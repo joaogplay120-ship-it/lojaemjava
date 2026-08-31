@@ -21,6 +21,7 @@ public class MenuLoja {
 		System.out.println("2- Consultar produto");
 		System.out.println("3- Verificar estoque");
 		System.out.println("4- Calcular valor do estoque");
+		System.out.println("5- Relatorio de estoque");
 		System.out.println("0- Sair");
 		System.out.println("==========================");
 		
@@ -46,6 +47,9 @@ public class MenuLoja {
 				CalcularProduto.calculadora(produto);
 			break;
 			
+			case 5:
+				RelatorioEstoque.relatorio(args);
+			
 			case 0:
 				System.out.println("Tchau!");
 			break;
@@ -55,7 +59,7 @@ public class MenuLoja {
 			}
 		}
 		
-		System.out.println("Sistema encerrado -> ");
+		System.out.println("Sistema encerrado");
 		
 		
 	}
