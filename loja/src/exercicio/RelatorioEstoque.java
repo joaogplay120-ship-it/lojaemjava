@@ -9,7 +9,7 @@ public class RelatorioEstoque {
 	
 		Scanner entradaCalvicie = new Scanner (System.in);
 		
-		System.out.println("Quantos produtos deseja analisar??");
+		System.out.println("Quantos produtos deseja analisar?");
 		
 		quantidadeProd = entradaCalvicie.nextInt();
 		

@@ -11,6 +11,7 @@ public class Principal {
 		MenuLoja.menu(args);
 		
 		entradaCalvicie.close();
+		
 	}
 
 }

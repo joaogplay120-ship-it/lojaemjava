@@ -6,7 +6,8 @@ public class NovoProduto {
 	
 	public static Produto novoProduto(Scanner entradaCalvicie) {
 		
-		System.out.println("===Lojao do pcc===");
+		
+		System.out.println("===Lojao do jao===");
 		
 		Produto produto = new Produto();	
 		

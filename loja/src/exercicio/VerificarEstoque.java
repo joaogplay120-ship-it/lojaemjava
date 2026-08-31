@@ -8,7 +8,7 @@ public class VerificarEstoque {
 		
 		Scanner entradaCalvicie = new Scanner (System.in);
 		
-		System.out.println("==Verifique o estoque dos seus produtos aqui==");
+		System.out.println("==Verifique o estoque dos seus produtos aqui :) ==");
 		
 		if (produto == null) {
 			System.out.println("Nenhum produto cadastrado!");

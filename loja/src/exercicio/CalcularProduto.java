@@ -6,6 +6,7 @@ public class CalcularProduto {
 
 	public static void calculadora(Produto produto) {
 		
+		
 		Scanner entradaCalvicie = new Scanner (System.in);
 		
 		System.out.println("Calcular Produto");

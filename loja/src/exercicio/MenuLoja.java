@@ -21,7 +21,7 @@ public class MenuLoja {
 		System.out.println("2- Consultar produto");
 		System.out.println("3- Verificar estoque");
 		System.out.println("4- Calcular valor do estoque");
-		System.out.println("5- Relatorio de estoque");
+		System.out.println("5- Relatório de estoque");
 		System.out.println("0- Sair");
 		System.out.println("==========================");
 		
